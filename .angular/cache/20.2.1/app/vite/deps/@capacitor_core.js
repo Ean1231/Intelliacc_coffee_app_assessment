@@ -8,7 +8,7 @@ import {
   WebView,
   buildRequestInit,
   registerPlugin
-} from "./chunk-26DNRIXR.js";
+} from "./chunk-L6YU2RW7.js";
 import "./chunk-QHQP2P2Z.js";
 export {
   Capacitor,

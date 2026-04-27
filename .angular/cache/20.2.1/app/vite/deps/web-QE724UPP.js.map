@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../node_modules/@capacitor/action-sheet/dist/esm/web.js"],
+  "sourcesContent": ["import { WebPlugin } from '@capacitor/core';\r\nexport class ActionSheetWeb extends WebPlugin {\r\n    async showActions(options) {\r\n        return new Promise((resolve, _reject) => {\r\n            let actionSheet = document.querySelector('pwa-action-sheet');\r\n            if (!actionSheet) {\r\n                actionSheet = document.createElement('pwa-action-sheet');\r\n                document.body.appendChild(actionSheet);\r\n            }\r\n            actionSheet.header = options.title;\r\n            actionSheet.cancelable = false;\r\n            actionSheet.options = options.options;\r\n            actionSheet.addEventListener('onSelection', async (e) => {\r\n                const selection = e.detail;\r\n                resolve({\r\n                    index: selection,\r\n                });\r\n            });\r\n        });\r\n    }\r\n}\r\n"],
+  "mappings": ";;;;;;;;AACO,IAAM,iBAAN,cAA6B,UAAU;AAAA,EACpC,YAAY,SAAS;AAAA;AACvB,aAAO,IAAI,QAAQ,CAAC,SAAS,YAAY;AACrC,YAAI,cAAc,SAAS,cAAc,kBAAkB;AAC3D,YAAI,CAAC,aAAa;AACd,wBAAc,SAAS,cAAc,kBAAkB;AACvD,mBAAS,KAAK,YAAY,WAAW;AAAA,QACzC;AACA,oBAAY,SAAS,QAAQ;AAC7B,oBAAY,aAAa;AACzB,oBAAY,UAAU,QAAQ;AAC9B,oBAAY,iBAAiB,eAAe,CAAO,MAAM;AACrD,gBAAM,YAAY,EAAE;AACpB,kBAAQ;AAAA,YACJ,OAAO;AAAA,UACX,CAAC;AAAA,QACL,EAAC;AAAA,MACL,CAAC;AAAA,IACL;AAAA;AACJ;",
+  "names": []
+}

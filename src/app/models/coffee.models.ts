@@ -6,7 +6,7 @@ export interface CoffeeFlavour {
   id: string;
   name: string;
   description: string;
-  intensity: number; // 1-5 scale
+  intensity: number; 
   price: number;
   image?: string;
   category: CoffeeCategory;
@@ -34,9 +34,7 @@ export const COFFEE_SIZES: Record<CoffeeSize, { name: string; multiplier: number
   large: { name: 'Large (16oz)', multiplier: 1.6 }
 };
 
-/**
- * Local DB entity for flavours used in CoffeeStock database
- */
+
 export interface FlavourRecord {
   id: string; // GUID/UUID string
   barcode: string;
@@ -45,6 +43,5 @@ export interface FlavourRecord {
   pricePerPod: number;
   podsPerBox: number;
   photoName?: string;
-  // Data URL or file URI for preview/storage in local DB
   photoData?: string;
 }

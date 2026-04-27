@@ -1,11 +1,11 @@
 import {
   registerPlugin
-} from "./chunk-26DNRIXR.js";
+} from "./chunk-L6YU2RW7.js";
 import "./chunk-QHQP2P2Z.js";
 
 // node_modules/@capacitor/dialog/dist/esm/index.js
 var Dialog = registerPlugin("Dialog", {
-  web: () => import("./web-AKQHWF74.js").then((m) => new m.DialogWeb())
+  web: () => import("./web-7PV7OSX4.js").then((m) => new m.DialogWeb())
 });
 export {
   Dialog

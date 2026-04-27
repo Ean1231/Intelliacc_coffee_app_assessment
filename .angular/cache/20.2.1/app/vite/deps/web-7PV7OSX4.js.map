@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../node_modules/@capacitor/dialog/dist/esm/web.js"],
+  "sourcesContent": ["import { WebPlugin } from '@capacitor/core';\r\nexport class DialogWeb extends WebPlugin {\r\n    async alert(options) {\r\n        window.alert(options.message);\r\n    }\r\n    async prompt(options) {\r\n        const val = window.prompt(options.message, options.inputText || '');\r\n        return {\r\n            value: val !== null ? val : '',\r\n            cancelled: val === null,\r\n        };\r\n    }\r\n    async confirm(options) {\r\n        const val = window.confirm(options.message);\r\n        return {\r\n            value: val,\r\n        };\r\n    }\r\n}\r\n"],
+  "mappings": ";;;;;;;;AACO,IAAM,YAAN,cAAwB,UAAU;AAAA,EAC/B,MAAM,SAAS;AAAA;AACjB,aAAO,MAAM,QAAQ,OAAO;AAAA,IAChC;AAAA;AAAA,EACM,OAAO,SAAS;AAAA;AAClB,YAAM,MAAM,OAAO,OAAO,QAAQ,SAAS,QAAQ,aAAa,EAAE;AAClE,aAAO;AAAA,QACH,OAAO,QAAQ,OAAO,MAAM;AAAA,QAC5B,WAAW,QAAQ;AAAA,MACvB;AAAA,IACJ;AAAA;AAAA,EACM,QAAQ,SAAS;AAAA;AACnB,YAAM,MAAM,OAAO,QAAQ,QAAQ,OAAO;AAC1C,aAAO;AAAA,QACH,OAAO;AAAA,MACX;AAAA,IACJ;AAAA;AACJ;",
+  "names": []
+}

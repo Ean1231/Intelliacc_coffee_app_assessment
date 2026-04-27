@@ -1,6 +1,6 @@
 import {
   registerPlugin
-} from "./chunk-26DNRIXR.js";
+} from "./chunk-L6YU2RW7.js";
 import "./chunk-QHQP2P2Z.js";
 
 // node_modules/@capacitor/action-sheet/dist/esm/definitions.js
@@ -14,7 +14,7 @@ var ActionSheetOptionStyle = ActionSheetButtonStyle;
 
 // node_modules/@capacitor/action-sheet/dist/esm/index.js
 var ActionSheet = registerPlugin("ActionSheet", {
-  web: () => import("./web-I5BTHAIY.js").then((m) => new m.ActionSheetWeb())
+  web: () => import("./web-QE724UPP.js").then((m) => new m.ActionSheetWeb())
 });
 export {
   ActionSheet,
